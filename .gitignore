@@ -1,0 +1,4 @@
+# 600MB of raw trade dumps — regenerate with 01_pull_trades.py
+trades_raw.ndjson
+*.ndjson
+__pycache__/

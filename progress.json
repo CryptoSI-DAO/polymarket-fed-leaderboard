@@ -1,0 +1,385 @@
+{
+  "markets": {
+    "0x17815081230e3b9c78b098162c33b1ffa68c4ec29c123d3d14989599e0c2e113": 10500,
+    "0x35cc41270f5cdfd59b45e68ab85dc51b0b900d286a6c74ea006b8572d9ff5934": 10500,
+    "0xe93c89c41d1bb08d3bb40066d8565df301a696563b2542256e6e8bbbb1ec490d": 10500,
+    "0x7c6c69d91b21cbbea08a13d0ad51c0e96a956045aaadc77bce507c6b0475b66e": 10500,
+    "0x6903b766f5fda3d5b02f4472a6b4154419e78b7fd126c0b29ce17bb8e20b20cc": 10500,
+    "0xcb111226a8271fed0c71bb5ec1bd67b2a4fd72f1eb08466e2180b9efa99d3f32": 10500,
+    "0x58f4542341fcc66a2197877b7487ebe901b689ec42bcdbb0a070f5536d91459e": 10500,
+    "0xfcd2fb666c5a346faee448e63267346a3ec394a52bce4c199877559da91cd2c1": 10500,
+    "0xd72622d154dfe65b9c019d6afcfe75a55717e5c502db611f555b101aafbf6ec5": 10500,
+    "0x0d14f5dc9fb3250ec888b1ac8d9fe9a0ce06f9d3ea60fdf138e8690622fea84c": 10500,
+    "0x36e8ca24d2a13435f519f15580d42b45cdbe3bc425fb39a7c2733260357af0fa": 10500,
+    "0xd4d00e5bf8b960cc37c74c1ec19e41e00b0706add203ddcfbb65ad006c5c223a": 10500,
+    "0xdeb615a52cd114e5aa27d8344ae506a72bea81f6ed13f5915f050b615a193c20": 10500,
+    "0xd6c49a94948e365aa74c09eef54d907b7ca534b243c387c375305d5cdd1afef3": 10500,
+    "0x257b18205f908aef01ef2d1d50e6fea7d29cf5486fe04031d8b101394476faed": 10500,
+    "0x25aa90b3cd98305e849189b4e8b770fc77fe89bccb7cf9656468414e01145d38": 10500,
+    "0x6a8c775d3a7ab901a5c4595dbc33478d654dc3b293be2b80fd64500cabbfcc37": 10500,
+    "0x53f82bd52566e30ae3f8131cb92095dd92ecdf2b0204af0edc226ee194e923fe": 10500,
+    "0x6ef34d5c7937cb8a1eb22234ddce8fe3eb1595e1f35c7d4f2101c58f3506e580": 10500,
+    "0xd6e0317cee513cc3afdc1954ac576b241ad2287536e88b17fd3a77b4c3d0976e": 10500,
+    "0x6c3d5fba5442f3e725eb89b7cffcc341ca3105cddaac09c1e4bc8e7010f0fe40": 10500,
+    "0x9f41a3e4a2ef548cf207c22a48dbaf73e28dda5ec014c145217f428aaf3769e3": 10500,
+    "0x02dc46f4354c1cc447577db82ba62cca1bda737bd67b73fe966ce1bfe580868f": 10500,
+    "0xe8d095422da9f6c3ceed727a4b6251177f618b002d2a698bfccb48716c7aa469": 10500,
+    "0x64123306a517e078fa636231a9cc9339a46bcfe3fadf62c92fdb031881c5d0d8": 10500,
+    "0x7883a3c40bb01cbd3b9ec9e3b73d75af705e300c9369f27178739cf3f4fa089a": 10500,
+    "0xf48f79d8e60ab1efa76e53bec8c005611bfdc097cc0e51dc2f612709c04f5acf": 10500,
+    "0x4e0f29885709d63bfcff29e80f4a8df1da9e97906ba9e21577b46a70858d8e06": 10500,
+    "0x04e07c6085d96ecc1ac7568d6cb640f09e4d300a25afc763b67f15d8f2c8597c": 10500,
+    "0x4e4a7df876b0c04f0b8b29b9073eddfbaf5c787192da825ae7ca1031bc8cfd15": 10500,
+    "0xdde06286a7b9464d344f410ab0b3d2ebc6469904e72c27fd982f65fdbf78768d": 10500,
+    "0xde04b189b3f19eaccda02529a3ea67abfc46bff5c0c8fc42d8a2d0ed7b8f0d41": 10500,
+    "0xa7cb4135c6d9c36da0e343874dd5b455de739c6d1b9f9f5583dd9320aacf5db2": 10500,
+    "0xb01e70a56199a6d5467f47a2b94e75e7c7218c128c8d0b8beb6dafed2f0d15c2": 10500,
+    "0x3d675f1c88099a57c12abca632cf926be1bf430125168321de06234e9930fe1a": 10500,
+    "0x4ede078cae84a5877ac32d7fb48811e5c23549a1904b7df06ff7935c6d79d831": 10500,
+    "0x8bf1c1536ecb1c08fe13c6b71e8ab1f58bf3461c4cb79f5f1679f869a06aef86": 10500,
+    "0xb5c0abeecb5502e6e8d83155c27819174d8317af3c425c3afc5a8c45257a3793": 10500,
+    "0x2a28cc33492516116690a20d290f9922acbe0ed367ff52a6082154474c7f2971": 10500,
+    "0x0d09f8cb4ac601074c02828328a893fdab030ece3ca682faaef89d82c43daec2": 10500,
+    "0x812d8819cda5c57e824719de0381d8e207a45b5b71da31a6425f6c2f181a3fc4": 10500,
+    "0x4a68d828f7263f34391484404380c34efa9566f12a08a88553ddbe8e285c3ae9": 10500,
+    "0x362c61cfb577a719526b03e7596a3ef3d6d9aadf5292e2e2391c2cdf62892730": 10500,
+    "0x834a4109dbd18f97695e4858b3a18d21fff19bc2dc7c055f18b96843ac1de17b": 10500,
+    "0x872c8e9a4e4808a2ab714c267bd8a93f63cb739c853d7e4de2b42009e73f9b3f": 10500,
+    "0xffdd774123c13df21ce755bfd4f65bde47a74f1377ea73c8b130d84c59831173": 10500,
+    "0x3a92a26ce837b361bd044acc2c0b81346ad66e9a891fc5ad27b9a35e6701c6e7": 10500,
+    "0x10bb455936cf8f22777bdb8d3a1b97760cae2215d60c15001c5d252c0f26478e": 10500,
+    "0xc5821602b440e61665dce5dcdc0fd20153864ba185d26a13e9be80fe98bb9e97": 10500,
+    "0xffffb2874475ae9c1e3a0e3c3c4b4e329eb3105427aa484f357bf41c5fd77c4f": 10500,
+    "0xbf1e237a1e8cbf9c0b454dc984f5dc789f57f85b077a6a7383489b00b75dc4af": 10500,
+    "0x5dbbf4cbb4cbca7c5967bfe92c0bd1667ac508fecb1e548c01def1a8cb43ea53": 10500,
+    "0xeed6da09683149b433aeb802bd8d3f78a6b6d8799fa75bd0d73c3f87c6b2b592": 10500,
+    "0xef5604329fee713a68f4faa9d3014614c7486525864a11f2ebb054179a0c362e": 10500,
+    "0xf7050a33a8444389ef1800e4476b43a987ff72668be0b616a4b457f5ba944a00": 10500,
+    "0xde507497bdd5d63090dfd8e6e29167216c66576bf8d029d87c99bef4e357c696": 10500,
+    "0x004e19d419d05dd366793689ce2af457d51bc921d9da4af867de09f0864a4305": 10500,
+    "0xa11a9c66032cbe8c607bf1b21591f65dfee9d5eb65d73cc8ad5009c1f9826fa3": 10500,
+    "0x71da2bbc04a7eae0d8ef739c17025d85917c0ea7db07646b6400a4f6ccb9f304": 10500,
+    "0xb685671ec5f12410f48006fad1ec60fa1a1e19f3a5ba09a81ab45b026821252d": 10500,
+    "0x3a5d8047acd8aa377956e65bd40bfafd47ff6d528559b22530fb3822bc1afbbe": 10500,
+    "0xe096e86ce9bceb560d099b0b5931f9cb697fb0625bcb5bfa94be07a8de238da7": 173,
+    "0x75c518002b3bea3df64c7ce6eef4d91f7cef00d6194f0dc1777955278ca6e71d": 184,
+    "0xe882d57e7dedf76d85bb0eacf06f53247b27013d0efd744d6525872cc402c5a8": 208,
+    "0x5942b98a5096325931c9559b863509290e93476bb6b65068c954a8532edd0e60": 264,
+    "0x48fa71ab466bc2d58594d4c5673d88b825eec7c5c262ee8f51807b6c795696fa": 156,
+    "0x2b0997b89f7dafe78edbc0741eec98d39b8ce0cbe400479c4566b7166aa1f97d": 306,
+    "0x29519bf9c3008a29bf901188f0f6dc6067e1f0ea1079fcd4e2c8c908a1f8d3d2": 340,
+    "0x5c0eb0be1b96f688bbd700259c9fd4a96ebb66454d3db63e57457539a5351d01": 369,
+    "0x7391c2d015ebdd64f130eedd010321ceaea0390bc66ecfa4e199702e301c15f5": 302,
+    "0x62150fd8ca78766e3eceb060cbc6eae939edfb3e28f61b536e96eacb6fa2f5b2": 327
+  },
+  "capped_markets": [
+    {
+      "cid": "0x17815081230e3b9c78b098162c33b1ffa68c4ec29c123d3d14989599e0c2e113",
+      "q": "Fed decreases interest rates by 50+ bps after January 2026 m",
+      "pulled": 10500
+    },
+    {
+      "cid": "0x35cc41270f5cdfd59b45e68ab85dc51b0b900d286a6c74ea006b8572d9ff5934",
+      "q": "Fed decreases interest rates by 25 bps after January 2026 me",
+      "pulled": 10500
+    },
+    {
+      "cid": "0xe93c89c41d1bb08d3bb40066d8565df301a696563b2542256e6e8bbbb1ec490d",
+      "q": "No change in Fed interest rates after January 2026 meeting?",
+      "pulled": 10500
+    },
+    {
+      "cid": "0x7c6c69d91b21cbbea08a13d0ad51c0e96a956045aaadc77bce507c6b0475b66e",
+      "q": "Fed increases interest rates by 25+ bps after January 2026 m",
+      "pulled": 10500
+    },
+    {
+      "cid": "0x6903b766f5fda3d5b02f4472a6b4154419e78b7fd126c0b29ce17bb8e20b20cc",
+      "q": "Fed decreases interest rates by 50+ bps after December 2025 ",
+      "pulled": 10500
+    },
+    {
+      "cid": "0xcb111226a8271fed0c71bb5ec1bd67b2a4fd72f1eb08466e2180b9efa99d3f32",
+      "q": "Fed decreases interest rates by 25 bps after December 2025 m",
+      "pulled": 10500
+    },
+    {
+      "cid": "0x58f4542341fcc66a2197877b7487ebe901b689ec42bcdbb0a070f5536d91459e",
+      "q": "No change in Fed interest rates after December 2025 meeting?",
+      "pulled": 10500
+    },
+    {
+      "cid": "0xfcd2fb666c5a346faee448e63267346a3ec394a52bce4c199877559da91cd2c1",
+      "q": "Fed increases interest rates by 25+ bps after December 2025 ",
+      "pulled": 10500
+    },
+    {
+      "cid": "0xd72622d154dfe65b9c019d6afcfe75a55717e5c502db611f555b101aafbf6ec5",
+      "q": "Will the Fed decrease interest rates by 50+ bps after the Ap",
+      "pulled": 10500
+    },
+    {
+      "cid": "0x0d14f5dc9fb3250ec888b1ac8d9fe9a0ce06f9d3ea60fdf138e8690622fea84c",
+      "q": "Will the Fed decrease interest rates by 25 bps after the Apr",
+      "pulled": 10500
+    },
+    {
+      "cid": "0x36e8ca24d2a13435f519f15580d42b45cdbe3bc425fb39a7c2733260357af0fa",
+      "q": "Will there be no change in Fed interest rates after the Apri",
+      "pulled": 10500
+    },
+    {
+      "cid": "0xd4d00e5bf8b960cc37c74c1ec19e41e00b0706add203ddcfbb65ad006c5c223a",
+      "q": "Will the Fed increase interest rates by 25+ bps after the Ap",
+      "pulled": 10500
+    },
+    {
+      "cid": "0xdeb615a52cd114e5aa27d8344ae506a72bea81f6ed13f5915f050b615a193c20",
+      "q": "Will the Fed decrease interest rates by 50+ bps after the Ma",
+      "pulled": 10500
+    },
+    {
+      "cid": "0xd6c49a94948e365aa74c09eef54d907b7ca534b243c387c375305d5cdd1afef3",
+      "q": "Will the Fed decrease interest rates by 25 bps after the Mar",
+      "pulled": 10500
+    },
+    {
+      "cid": "0x257b18205f908aef01ef2d1d50e6fea7d29cf5486fe04031d8b101394476faed",
+      "q": "Will there be no change in Fed interest rates after the Marc",
+      "pulled": 10500
+    },
+    {
+      "cid": "0x25aa90b3cd98305e849189b4e8b770fc77fe89bccb7cf9656468414e01145d38",
+      "q": "Will the Fed increase interest rates by 25+ bps after the Ma",
+      "pulled": 10500
+    },
+    {
+      "cid": "0x6a8c775d3a7ab901a5c4595dbc33478d654dc3b293be2b80fd64500cabbfcc37",
+      "q": "Fed decreases interest rates by 50+ bps after October 2025 m",
+      "pulled": 10500
+    },
+    {
+      "cid": "0x53f82bd52566e30ae3f8131cb92095dd92ecdf2b0204af0edc226ee194e923fe",
+      "q": "Fed decreases interest rates by 25 bps after October 2025 me",
+      "pulled": 10500
+    },
+    {
+      "cid": "0x6ef34d5c7937cb8a1eb22234ddce8fe3eb1595e1f35c7d4f2101c58f3506e580",
+      "q": "No change in Fed interest rates after October 2025 meeting?",
+      "pulled": 10500
+    },
+    {
+      "cid": "0xd6e0317cee513cc3afdc1954ac576b241ad2287536e88b17fd3a77b4c3d0976e",
+      "q": "Fed increases interest rates by 25+ bps after October 2025 m",
+      "pulled": 10500
+    },
+    {
+      "cid": "0x6c3d5fba5442f3e725eb89b7cffcc341ca3105cddaac09c1e4bc8e7010f0fe40",
+      "q": "Fed decreases interest rates by 50+ bps after September 2025",
+      "pulled": 10500
+    },
+    {
+      "cid": "0x9f41a3e4a2ef548cf207c22a48dbaf73e28dda5ec014c145217f428aaf3769e3",
+      "q": "Fed decreases interest rates by 25 bps after September 2025 ",
+      "pulled": 10500
+    },
+    {
+      "cid": "0x02dc46f4354c1cc447577db82ba62cca1bda737bd67b73fe966ce1bfe580868f",
+      "q": "No change in Fed interest rates after September 2025 meeting",
+      "pulled": 10500
+    },
+    {
+      "cid": "0xe8d095422da9f6c3ceed727a4b6251177f618b002d2a698bfccb48716c7aa469",
+      "q": "Fed increases interest rates by 25+ bps after September 2025",
+      "pulled": 10500
+    },
+    {
+      "cid": "0x64123306a517e078fa636231a9cc9339a46bcfe3fadf62c92fdb031881c5d0d8",
+      "q": "Fed decreases interest rates by 75+ bps after January 2025 m",
+      "pulled": 10500
+    },
+    {
+      "cid": "0x7883a3c40bb01cbd3b9ec9e3b73d75af705e300c9369f27178739cf3f4fa089a",
+      "q": "Fed decreases interest rates by 50 bps after January 2025 me",
+      "pulled": 10500
+    },
+    {
+      "cid": "0xf48f79d8e60ab1efa76e53bec8c005611bfdc097cc0e51dc2f612709c04f5acf",
+      "q": "Fed decreases interest rates by 25 bps after January 2025 me",
+      "pulled": 10500
+    },
+    {
+      "cid": "0x4e0f29885709d63bfcff29e80f4a8df1da9e97906ba9e21577b46a70858d8e06",
+      "q": "No change in Fed interest rates after January 2025 meeting?",
+      "pulled": 10500
+    },
+    {
+      "cid": "0x04e07c6085d96ecc1ac7568d6cb640f09e4d300a25afc763b67f15d8f2c8597c",
+      "q": "Fed increases interest rates by 25+ bps after January 2025 m",
+      "pulled": 10500
+    },
+    {
+      "cid": "0x4e4a7df876b0c04f0b8b29b9073eddfbaf5c787192da825ae7ca1031bc8cfd15",
+      "q": "Will the Fed decrease interest rates by 50+ bps after the Ju",
+      "pulled": 10500
+    },
+    {
+      "cid": "0xdde06286a7b9464d344f410ab0b3d2ebc6469904e72c27fd982f65fdbf78768d",
+      "q": "Will the Fed decrease interest rates by 25 bps after the Jun",
+      "pulled": 10500
+    },
+    {
+      "cid": "0xde04b189b3f19eaccda02529a3ea67abfc46bff5c0c8fc42d8a2d0ed7b8f0d41",
+      "q": "Will there be no change in Fed interest rates after the June",
+      "pulled": 10500
+    },
+    {
+      "cid": "0xa7cb4135c6d9c36da0e343874dd5b455de739c6d1b9f9f5583dd9320aacf5db2",
+      "q": "Will the Fed increase interest rates by 25 bps after the Jun",
+      "pulled": 10500
+    },
+    {
+      "cid": "0xb01e70a56199a6d5467f47a2b94e75e7c7218c128c8d0b8beb6dafed2f0d15c2",
+      "q": "Will the Fed increase interest rates by 50+ bps after the Ju",
+      "pulled": 10500
+    },
+    {
+      "cid": "0x3d675f1c88099a57c12abca632cf926be1bf430125168321de06234e9930fe1a",
+      "q": "Will the Fed decrease interest rates by 50+ bps after the Ju",
+      "pulled": 10500
+    },
+    {
+      "cid": "0x4ede078cae84a5877ac32d7fb48811e5c23549a1904b7df06ff7935c6d79d831",
+      "q": "Will the Fed decrease interest rates by 25 bps after the Jul",
+      "pulled": 10500
+    },
+    {
+      "cid": "0x8bf1c1536ecb1c08fe13c6b71e8ab1f58bf3461c4cb79f5f1679f869a06aef86",
+      "q": "Will there be no change in Fed interest rates after the July",
+      "pulled": 10500
+    },
+    {
+      "cid": "0xb5c0abeecb5502e6e8d83155c27819174d8317af3c425c3afc5a8c45257a3793",
+      "q": "Will the Fed increase interest rates by 25 bps after the Jul",
+      "pulled": 10500
+    },
+    {
+      "cid": "0x2a28cc33492516116690a20d290f9922acbe0ed367ff52a6082154474c7f2971",
+      "q": "Will the Fed increase interest rates by 50+ bps after the Ju",
+      "pulled": 10500
+    },
+    {
+      "cid": "0x0d09f8cb4ac601074c02828328a893fdab030ece3ca682faaef89d82c43daec2",
+      "q": "Fed decreases interest rates by 50+ bps after July 2025 meet",
+      "pulled": 10500
+    },
+    {
+      "cid": "0x812d8819cda5c57e824719de0381d8e207a45b5b71da31a6425f6c2f181a3fc4",
+      "q": "Fed decreases interest rates by 25 bps after July 2025 meeti",
+      "pulled": 10500
+    },
+    {
+      "cid": "0x4a68d828f7263f34391484404380c34efa9566f12a08a88553ddbe8e285c3ae9",
+      "q": "No change in Fed interest rates after July 2025 meeting?",
+      "pulled": 10500
+    },
+    {
+      "cid": "0x362c61cfb577a719526b03e7596a3ef3d6d9aadf5292e2e2391c2cdf62892730",
+      "q": "Fed increases interest rates by 25+ bps after July 2025 meet",
+      "pulled": 10500
+    },
+    {
+      "cid": "0x834a4109dbd18f97695e4858b3a18d21fff19bc2dc7c055f18b96843ac1de17b",
+      "q": "Fed decreases interest rates by 50+ bps after June 2025 meet",
+      "pulled": 10500
+    },
+    {
+      "cid": "0x872c8e9a4e4808a2ab714c267bd8a93f63cb739c853d7e4de2b42009e73f9b3f",
+      "q": "Fed decreases interest rates by 25 bps after June 2025 meeti",
+      "pulled": 10500
+    },
+    {
+      "cid": "0xffdd774123c13df21ce755bfd4f65bde47a74f1377ea73c8b130d84c59831173",
+      "q": "No change in Fed interest rates after June 2025 meeting?",
+      "pulled": 10500
+    },
+    {
+      "cid": "0x3a92a26ce837b361bd044acc2c0b81346ad66e9a891fc5ad27b9a35e6701c6e7",
+      "q": "Fed increases interest rates by 25+ bps after June 2025 meet",
+      "pulled": 10500
+    },
+    {
+      "cid": "0x10bb455936cf8f22777bdb8d3a1b97760cae2215d60c15001c5d252c0f26478e",
+      "q": "Fed decreases interest rates by 50+ bps after May 2025 meeti",
+      "pulled": 10500
+    },
+    {
+      "cid": "0xc5821602b440e61665dce5dcdc0fd20153864ba185d26a13e9be80fe98bb9e97",
+      "q": "Fed decreases interest rates by 25 bps after May 2025 meetin",
+      "pulled": 10500
+    },
+    {
+      "cid": "0xffffb2874475ae9c1e3a0e3c3c4b4e329eb3105427aa484f357bf41c5fd77c4f",
+      "q": "No change in Fed interest rates after May 2025 meeting?",
+      "pulled": 10500
+    },
+    {
+      "cid": "0xbf1e237a1e8cbf9c0b454dc984f5dc789f57f85b077a6a7383489b00b75dc4af",
+      "q": "Fed increases interest rates by 25+ bps after May 2025 meeti",
+      "pulled": 10500
+    },
+    {
+      "cid": "0x5dbbf4cbb4cbca7c5967bfe92c0bd1667ac508fecb1e548c01def1a8cb43ea53",
+      "q": "Fed decreases interest rates by 50+ bps after March 2025 mee",
+      "pulled": 10500
+    },
+    {
+      "cid": "0xeed6da09683149b433aeb802bd8d3f78a6b6d8799fa75bd0d73c3f87c6b2b592",
+      "q": "Fed decreases interest rates by 25 bps after March 2025 meet",
+      "pulled": 10500
+    },
+    {
+      "cid": "0xef5604329fee713a68f4faa9d3014614c7486525864a11f2ebb054179a0c362e",
+      "q": "No change in Fed interest rates after March 2025 meeting?",
+      "pulled": 10500
+    },
+    {
+      "cid": "0xf7050a33a8444389ef1800e4476b43a987ff72668be0b616a4b457f5ba944a00",
+      "q": "Fed increases interest rates by 25+ bps after March 2025 mee",
+      "pulled": 10500
+    },
+    {
+      "cid": "0xde507497bdd5d63090dfd8e6e29167216c66576bf8d029d87c99bef4e357c696",
+      "q": "Fed decreases interest rates by 75+ bps after December 2024 ",
+      "pulled": 10500
+    },
+    {
+      "cid": "0x004e19d419d05dd366793689ce2af457d51bc921d9da4af867de09f0864a4305",
+      "q": "Fed decreases interest rates by 50 bps after December 2024 m",
+      "pulled": 10500
+    },
+    {
+      "cid": "0xa11a9c66032cbe8c607bf1b21591f65dfee9d5eb65d73cc8ad5009c1f9826fa3",
+      "q": "Fed decreases interest rates by 25 bps after December 2024 m",
+      "pulled": 10500
+    },
+    {
+      "cid": "0x71da2bbc04a7eae0d8ef739c17025d85917c0ea7db07646b6400a4f6ccb9f304",
+      "q": "No change in Fed interest rates after December 2024 meeting?",
+      "pulled": 10500
+    },
+    {
+      "cid": "0xb685671ec5f12410f48006fad1ec60fa1a1e19f3a5ba09a81ab45b026821252d",
+      "q": "Fed increases interest rates by 25+ bps after December 2024 ",
+      "pulled": 10500
+    },
+    {
+      "cid": "0x3a5d8047acd8aa377956e65bd40bfafd47ff6d528559b22530fb3822bc1afbbe",
+      "q": "Will the FED change rates to another level after December me",
+      "pulled": 10500
+    }
+  ],
+  "total_trades": 643129,
+  "total_bytes": 600872467,
+  "elapsed_sec": 912.5255360603333
+}
