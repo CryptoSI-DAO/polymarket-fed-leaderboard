@@ -1,6 +1,16 @@
 # Polymarket Fed Decision Leaderboard
 
-Who actually made money trading **Fed interest-rate decision markets** on Polymarket — and how good were they?
+> ## ⚠️ ERRATUM (2026-11-30) — the P&L figures in this README are WRONG
+>
+> Polymarket's own accounting for the #1 wallet below (`cigarettes`) shows **Total PnL ≈ −$58K on $628M lifetime volume** (187K markets traded, biggest single win $2.6M) — roughly breakeven, **not** the "+$10.68M at 96.4% win rate" claimed below. The same inflation affects every maker-style wallet in these CSVs.
+>
+> **Root cause (verified):** `02_analyze.py` double-credits offsetting fills. Its per-outcome share/cash netting collapses maker-style paired legs into phantom "free" share stacks, and redemption math then pays every surviving share $1. Smoking gun: the entire claimed $10.7M sits in **five entries of the same Xi Jinping market**, while Polymarket's official records show the wallet's biggest single win ever is $2.6M — the rest is the same position counted repeatedly. Win-*rates* from this script are equally unreliable.
+>
+> **Additional data trap:** the v1 Data API caps per-market history at 10,000 trades, so the busiest Fed markets are partially captured here. And note `data-api.polymarket.com/v2/user-pnl`, while per-wallet, returns polluted aggregates (reports $171B volume for this wallet vs $628M actual) — don't use it as ground truth either.
+>
+> **What remains trustworthy:** market/trade archaeology, the raw pulls, and per-position data from `v2/positions` (cross-checks cleanly against `v2/value` and profile stats). **Do not trust the P&L columns for high-frequency wallets.** Cross-check any wallet against its Polymarket profile before drawing conclusions.
+
+Who actually made money trading **Fed interest-rate decision markets** on Polymarket — and how good were they? *(Original analysis follows — preserved for the record, with the erratum above applying to all P&L figures.)*
 
 This is a small research pipeline (3 Python scripts, stdlib-only, zero dependencies) that pulls the complete trade history of every closed Fed decision market on Polymarket, computes per-wallet realised P&L, and ranks the leaders.
 
